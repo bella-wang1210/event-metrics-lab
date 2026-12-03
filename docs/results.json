@@ -1,0 +1,1172 @@
+{
+  "cutoff": "2026-01-09T00:00:00+00:00",
+  "permutations": 32,
+  "scenarios": {
+    "duplicates": {
+      "accepted": 36,
+      "duplicates": 36,
+      "rows": [
+        {
+          "activated": 4,
+          "activation_eligible": 6,
+          "activation_rate": 0.6666666666666666,
+          "channel": "organic",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.5,
+          "retained": 3,
+          "signups": 6
+        },
+        {
+          "activated": 3,
+          "activation_eligible": 6,
+          "activation_rate": 0.5,
+          "channel": "paid",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.3333333333333333,
+          "retained": 2,
+          "signups": 6
+        }
+      ],
+      "snapshots": []
+    },
+    "late": {
+      "accepted": 36,
+      "duplicates": 0,
+      "rows": [
+        {
+          "activated": 4,
+          "activation_eligible": 6,
+          "activation_rate": 0.6666666666666666,
+          "channel": "organic",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.5,
+          "retained": 3,
+          "signups": 6
+        },
+        {
+          "activated": 3,
+          "activation_eligible": 6,
+          "activation_rate": 0.5,
+          "channel": "paid",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.3333333333333333,
+          "retained": 2,
+          "signups": 6
+        }
+      ],
+      "snapshots": [
+        {
+          "event_id": "user-00-goal_created",
+          "received_at": "2026-01-10T00:00:00+00:00",
+          "rows": [
+            {
+              "activated": 4,
+              "activation_eligible": 6,
+              "activation_rate": 0.6666666666666666,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.3333333333333333,
+              "retained": 2,
+              "signups": 6
+            },
+            {
+              "activated": 3,
+              "activation_eligible": 6,
+              "activation_rate": 0.5,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.3333333333333333,
+              "retained": 2,
+              "signups": 6
+            }
+          ]
+        },
+        {
+          "event_id": "user-00-return",
+          "received_at": "2026-01-11T00:00:00+00:00",
+          "rows": [
+            {
+              "activated": 4,
+              "activation_eligible": 6,
+              "activation_rate": 0.6666666666666666,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.5,
+              "retained": 3,
+              "signups": 6
+            },
+            {
+              "activated": 3,
+              "activation_eligible": 6,
+              "activation_rate": 0.5,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.3333333333333333,
+              "retained": 2,
+              "signups": 6
+            }
+          ]
+        }
+      ]
+    },
+    "ordered": {
+      "accepted": 36,
+      "duplicates": 0,
+      "rows": [
+        {
+          "activated": 4,
+          "activation_eligible": 6,
+          "activation_rate": 0.6666666666666666,
+          "channel": "organic",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.5,
+          "retained": 3,
+          "signups": 6
+        },
+        {
+          "activated": 3,
+          "activation_eligible": 6,
+          "activation_rate": 0.5,
+          "channel": "paid",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.3333333333333333,
+          "retained": 2,
+          "signups": 6
+        }
+      ],
+      "snapshots": []
+    },
+    "out_of_order": {
+      "accepted": 36,
+      "duplicates": 0,
+      "rows": [
+        {
+          "activated": 4,
+          "activation_eligible": 6,
+          "activation_rate": 0.6666666666666666,
+          "channel": "organic",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.5,
+          "retained": 3,
+          "signups": 6
+        },
+        {
+          "activated": 3,
+          "activation_eligible": 6,
+          "activation_rate": 0.5,
+          "channel": "paid",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.3333333333333333,
+          "retained": 2,
+          "signups": 6
+        }
+      ],
+      "snapshots": [
+        {
+          "event_id": "user-01-return-d6",
+          "received_at": "2026-01-09T00:00:00+00:00",
+          "rows": []
+        },
+        {
+          "event_id": "user-00-return",
+          "received_at": "2026-01-09T00:00:01+00:00",
+          "rows": []
+        },
+        {
+          "event_id": "user-10-return-d6",
+          "received_at": "2026-01-09T00:00:02+00:00",
+          "rows": []
+        },
+        {
+          "event_id": "user-01-signup",
+          "received_at": "2026-01-09T00:00:03+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-02-return-d6",
+          "received_at": "2026-01-09T00:00:04+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-04-signup",
+          "received_at": "2026-01-09T00:00:05+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            }
+          ]
+        },
+        {
+          "event_id": "user-10-signup",
+          "received_at": "2026-01-09T00:00:06+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-04-return-d6",
+          "received_at": "2026-01-09T00:00:07+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-08-return-d6",
+          "received_at": "2026-01-09T00:00:08+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-06-return-d6",
+          "received_at": "2026-01-09T00:00:09+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-07-return-d6",
+          "received_at": "2026-01-09T00:00:10+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-06-return",
+          "received_at": "2026-01-09T00:00:11+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-03-return-d6",
+          "received_at": "2026-01-09T00:00:12+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-09-return-d6",
+          "received_at": "2026-01-09T00:00:13+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-05-signup",
+          "received_at": "2026-01-09T00:00:14+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 3,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 3
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-09-return",
+          "received_at": "2026-01-09T00:00:15+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 3,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 3
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-00-return-d6",
+          "received_at": "2026-01-09T00:00:16+00:00",
+          "rows": [
+            {
+              "activated": 0,
+              "activation_eligible": 3,
+              "activation_rate": 0.0,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 3
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-01-goal_created",
+          "received_at": "2026-01-09T00:00:17+00:00",
+          "rows": [
+            {
+              "activated": 1,
+              "activation_eligible": 3,
+              "activation_rate": 0.3333333333333333,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 3
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 1,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 1,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 1
+            }
+          ]
+        },
+        {
+          "event_id": "user-08-signup",
+          "received_at": "2026-01-09T00:00:18+00:00",
+          "rows": [
+            {
+              "activated": 1,
+              "activation_eligible": 3,
+              "activation_rate": 0.3333333333333333,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 3
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            }
+          ]
+        },
+        {
+          "event_id": "user-00-signup",
+          "received_at": "2026-01-09T00:00:19+00:00",
+          "rows": [
+            {
+              "activated": 1,
+              "activation_eligible": 4,
+              "activation_rate": 0.25,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 4,
+              "d7_retention": 0.25,
+              "retained": 1,
+              "signups": 4
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            }
+          ]
+        },
+        {
+          "event_id": "user-03-signup",
+          "received_at": "2026-01-09T00:00:20+00:00",
+          "rows": [
+            {
+              "activated": 1,
+              "activation_eligible": 5,
+              "activation_rate": 0.2,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 5,
+              "d7_retention": 0.2,
+              "retained": 1,
+              "signups": 5
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            }
+          ]
+        },
+        {
+          "event_id": "user-04-return",
+          "received_at": "2026-01-09T00:00:21+00:00",
+          "rows": [
+            {
+              "activated": 1,
+              "activation_eligible": 5,
+              "activation_rate": 0.2,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 5,
+              "d7_retention": 0.4,
+              "retained": 2,
+              "signups": 5
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 2,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 2,
+              "d7_retention": 0.0,
+              "retained": 0,
+              "signups": 2
+            }
+          ]
+        },
+        {
+          "event_id": "user-06-signup",
+          "received_at": "2026-01-09T00:00:22+00:00",
+          "rows": [
+            {
+              "activated": 1,
+              "activation_eligible": 5,
+              "activation_rate": 0.2,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 5,
+              "d7_retention": 0.4,
+              "retained": 2,
+              "signups": 5
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 3,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.3333333333333333,
+              "retained": 1,
+              "signups": 3
+            }
+          ]
+        },
+        {
+          "event_id": "user-05-return-d6",
+          "received_at": "2026-01-09T00:00:23+00:00",
+          "rows": [
+            {
+              "activated": 1,
+              "activation_eligible": 5,
+              "activation_rate": 0.2,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 5,
+              "d7_retention": 0.4,
+              "retained": 2,
+              "signups": 5
+            },
+            {
+              "activated": 0,
+              "activation_eligible": 3,
+              "activation_rate": 0.0,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.3333333333333333,
+              "retained": 1,
+              "signups": 3
+            }
+          ]
+        },
+        {
+          "event_id": "user-06-goal_created",
+          "received_at": "2026-01-09T00:00:24+00:00",
+          "rows": [
+            {
+              "activated": 1,
+              "activation_eligible": 5,
+              "activation_rate": 0.2,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 5,
+              "d7_retention": 0.4,
+              "retained": 2,
+              "signups": 5
+            },
+            {
+              "activated": 1,
+              "activation_eligible": 3,
+              "activation_rate": 0.3333333333333333,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.3333333333333333,
+              "retained": 1,
+              "signups": 3
+            }
+          ]
+        },
+        {
+          "event_id": "user-00-goal_created",
+          "received_at": "2026-01-09T00:00:25+00:00",
+          "rows": [
+            {
+              "activated": 2,
+              "activation_eligible": 5,
+              "activation_rate": 0.4,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 5,
+              "d7_retention": 0.4,
+              "retained": 2,
+              "signups": 5
+            },
+            {
+              "activated": 1,
+              "activation_eligible": 3,
+              "activation_rate": 0.3333333333333333,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.3333333333333333,
+              "retained": 1,
+              "signups": 3
+            }
+          ]
+        },
+        {
+          "event_id": "user-04-goal_created",
+          "received_at": "2026-01-09T00:00:26+00:00",
+          "rows": [
+            {
+              "activated": 3,
+              "activation_eligible": 5,
+              "activation_rate": 0.6,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 5,
+              "d7_retention": 0.4,
+              "retained": 2,
+              "signups": 5
+            },
+            {
+              "activated": 1,
+              "activation_eligible": 3,
+              "activation_rate": 0.3333333333333333,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.3333333333333333,
+              "retained": 1,
+              "signups": 3
+            }
+          ]
+        },
+        {
+          "event_id": "user-02-signup",
+          "received_at": "2026-01-09T00:00:27+00:00",
+          "rows": [
+            {
+              "activated": 3,
+              "activation_eligible": 6,
+              "activation_rate": 0.5,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.3333333333333333,
+              "retained": 2,
+              "signups": 6
+            },
+            {
+              "activated": 1,
+              "activation_eligible": 3,
+              "activation_rate": 0.3333333333333333,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.3333333333333333,
+              "retained": 1,
+              "signups": 3
+            }
+          ]
+        },
+        {
+          "event_id": "user-10-goal_created",
+          "received_at": "2026-01-09T00:00:28+00:00",
+          "rows": [
+            {
+              "activated": 3,
+              "activation_eligible": 6,
+              "activation_rate": 0.5,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.3333333333333333,
+              "retained": 2,
+              "signups": 6
+            },
+            {
+              "activated": 2,
+              "activation_eligible": 3,
+              "activation_rate": 0.6666666666666666,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 3,
+              "d7_retention": 0.3333333333333333,
+              "retained": 1,
+              "signups": 3
+            }
+          ]
+        },
+        {
+          "event_id": "user-09-signup",
+          "received_at": "2026-01-09T00:00:29+00:00",
+          "rows": [
+            {
+              "activated": 3,
+              "activation_eligible": 6,
+              "activation_rate": 0.5,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.3333333333333333,
+              "retained": 2,
+              "signups": 6
+            },
+            {
+              "activated": 2,
+              "activation_eligible": 4,
+              "activation_rate": 0.5,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 4,
+              "d7_retention": 0.5,
+              "retained": 2,
+              "signups": 4
+            }
+          ]
+        },
+        {
+          "event_id": "user-03-goal_created",
+          "received_at": "2026-01-09T00:00:30+00:00",
+          "rows": [
+            {
+              "activated": 4,
+              "activation_eligible": 6,
+              "activation_rate": 0.6666666666666666,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.3333333333333333,
+              "retained": 2,
+              "signups": 6
+            },
+            {
+              "activated": 2,
+              "activation_eligible": 4,
+              "activation_rate": 0.5,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 4,
+              "d7_retention": 0.5,
+              "retained": 2,
+              "signups": 4
+            }
+          ]
+        },
+        {
+          "event_id": "user-11-signup",
+          "received_at": "2026-01-09T00:00:31+00:00",
+          "rows": [
+            {
+              "activated": 4,
+              "activation_eligible": 6,
+              "activation_rate": 0.6666666666666666,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.3333333333333333,
+              "retained": 2,
+              "signups": 6
+            },
+            {
+              "activated": 2,
+              "activation_eligible": 5,
+              "activation_rate": 0.4,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 5,
+              "d7_retention": 0.4,
+              "retained": 2,
+              "signups": 5
+            }
+          ]
+        },
+        {
+          "event_id": "user-11-return-d6",
+          "received_at": "2026-01-09T00:00:32+00:00",
+          "rows": [
+            {
+              "activated": 4,
+              "activation_eligible": 6,
+              "activation_rate": 0.6666666666666666,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.3333333333333333,
+              "retained": 2,
+              "signups": 6
+            },
+            {
+              "activated": 2,
+              "activation_eligible": 5,
+              "activation_rate": 0.4,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 5,
+              "d7_retention": 0.4,
+              "retained": 2,
+              "signups": 5
+            }
+          ]
+        },
+        {
+          "event_id": "user-02-return",
+          "received_at": "2026-01-09T00:00:33+00:00",
+          "rows": [
+            {
+              "activated": 4,
+              "activation_eligible": 6,
+              "activation_rate": 0.6666666666666666,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.5,
+              "retained": 3,
+              "signups": 6
+            },
+            {
+              "activated": 2,
+              "activation_eligible": 5,
+              "activation_rate": 0.4,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 5,
+              "d7_retention": 0.4,
+              "retained": 2,
+              "signups": 5
+            }
+          ]
+        },
+        {
+          "event_id": "user-07-signup",
+          "received_at": "2026-01-09T00:00:34+00:00",
+          "rows": [
+            {
+              "activated": 4,
+              "activation_eligible": 6,
+              "activation_rate": 0.6666666666666666,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.5,
+              "retained": 3,
+              "signups": 6
+            },
+            {
+              "activated": 2,
+              "activation_eligible": 6,
+              "activation_rate": 0.3333333333333333,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.3333333333333333,
+              "retained": 2,
+              "signups": 6
+            }
+          ]
+        },
+        {
+          "event_id": "user-08-goal_created",
+          "received_at": "2026-01-09T00:00:35+00:00",
+          "rows": [
+            {
+              "activated": 4,
+              "activation_eligible": 6,
+              "activation_rate": 0.6666666666666666,
+              "channel": "organic",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.5,
+              "retained": 3,
+              "signups": 6
+            },
+            {
+              "activated": 3,
+              "activation_eligible": 6,
+              "activation_rate": 0.5,
+              "channel": "paid",
+              "cohort_date": "2026-01-01",
+              "d7_eligible": 6,
+              "d7_retention": 0.3333333333333333,
+              "retained": 2,
+              "signups": 6
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "timeline": [
+    {
+      "event_id": "initial report",
+      "received_at": "2026-01-09T00:00:00+00:00",
+      "rows": [
+        {
+          "activated": 3,
+          "activation_eligible": 6,
+          "activation_rate": 0.5,
+          "channel": "organic",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.3333333333333333,
+          "retained": 2,
+          "signups": 6
+        },
+        {
+          "activated": 3,
+          "activation_eligible": 6,
+          "activation_rate": 0.5,
+          "channel": "paid",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.3333333333333333,
+          "retained": 2,
+          "signups": 6
+        }
+      ]
+    },
+    {
+      "event_id": "user-00-goal_created",
+      "received_at": "2026-01-10T00:00:00+00:00",
+      "rows": [
+        {
+          "activated": 4,
+          "activation_eligible": 6,
+          "activation_rate": 0.6666666666666666,
+          "channel": "organic",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.3333333333333333,
+          "retained": 2,
+          "signups": 6
+        },
+        {
+          "activated": 3,
+          "activation_eligible": 6,
+          "activation_rate": 0.5,
+          "channel": "paid",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.3333333333333333,
+          "retained": 2,
+          "signups": 6
+        }
+      ]
+    },
+    {
+      "event_id": "user-00-return",
+      "received_at": "2026-01-11T00:00:00+00:00",
+      "rows": [
+        {
+          "activated": 4,
+          "activation_eligible": 6,
+          "activation_rate": 0.6666666666666666,
+          "channel": "organic",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.5,
+          "retained": 3,
+          "signups": 6
+        },
+        {
+          "activated": 3,
+          "activation_eligible": 6,
+          "activation_rate": 0.5,
+          "channel": "paid",
+          "cohort_date": "2026-01-01",
+          "d7_eligible": 6,
+          "d7_retention": 0.3333333333333333,
+          "retained": 2,
+          "signups": 6
+        }
+      ]
+    }
+  ]
+}
